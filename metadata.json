@@ -1,0 +1,6 @@
+{
+  "name": "RuView 3D Spatial Presence Map",
+  "description": "3D Spatial Presence Map of WiFi CSI sensing networks with live movement tracking and multiplayer synchronization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
